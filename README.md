@@ -26,6 +26,8 @@ claude mcp add --transport http jguang https://jiguang132.com/mcp
 
 - **MCP Endpoint (Streamable HTTP):** `https://jiguang132.com/mcp`
 - **Read-Only Tools:** `list_resources`, `get_resource`, `search_components`, `read_docs`, `search_icons`, `search_logos`, `list_templates`, `get_template`
+- **Official MCP Registry:** `io.github.jiguang132/jguang` ([registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/v0.1/servers?search=jiguang132))
+- **Glama MCP Connector:** [glama.ai/mcp/connectors/com.jiguang132/jguang](https://glama.ai/mcp/connectors/com.jiguang132/jguang) (browse tools, quality score, and test online in MCP Inspector)
 - **Full Documentation & Markdown Index:** [jiguang132.com/agents](https://jiguang132.com/agents) · [jiguang132.com/llms.txt](https://jiguang132.com/llms.txt) · [For Claude Code](https://jiguang132.com/for/claude-code)
 
 ## Included Skills (23)
